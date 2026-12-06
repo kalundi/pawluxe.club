@@ -91,12 +91,12 @@ body .eyebrow {
 
 /* ---------- Spacing & hairline dividers ---------- */
 body .section {
-  padding-top: 104px;
-  padding-bottom: 104px;
+  padding-top: 32px;
+  padding-bottom: 32px;
   border-top: 1px solid rgba(185, 129, 69, .16);
 }
 @media (max-width: 760px) {
-  body .section { padding-top: 64px; padding-bottom: 64px; }
+  body .section { padding-top: 20px; padding-bottom: 20px; }
 }
 
 /* ---------- One button system ----------
